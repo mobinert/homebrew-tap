@@ -1,9 +1,9 @@
 class Machunt < Formula
   desc "Local macOS security scanner with readable change reports"
   homepage "https://mobinert.github.io/machunt/"
-  url "https://github.com/mobinert/machunt/releases/download/v3.0.0-rc.1/machunt-3.0.0-rc.1.tar.gz"
-  version "3.0.0-rc.1"
-  sha256 "3ae28d0331097557d1845903909f73d4194d7530b88a29af24957dc6917df852"
+  url "https://github.com/mobinert/machunt/releases/download/v3.0.0-rc.2/machunt-3.0.0-rc.2.tar.gz"
+  version "3.0.0-rc.2"
+  sha256 "5168ac1832f99c581fb8c776db6a4a3e8850efc919c74ba92826332a384f1735"
   license "MIT"
 
   depends_on macos: :sequoia
